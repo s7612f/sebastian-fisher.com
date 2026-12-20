@@ -6,3 +6,6 @@
 !.dev.vars.example
 .env*
 !.env.example
+
+# scratch
+_junk/
